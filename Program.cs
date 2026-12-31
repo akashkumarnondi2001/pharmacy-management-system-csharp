@@ -8,7 +8,7 @@ namespace PharmachyManagementSystem
 {
     internal static class Program
     {
-        /// <summary>
+        /// <summary>cs
         /// The main entry point for the application.
         /// </summary>
         [STAThread]
