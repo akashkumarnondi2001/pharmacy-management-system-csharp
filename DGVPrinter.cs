@@ -12,7 +12,7 @@ using System.Windows.Forms.VisualStyles;
 using System.IO;
 using System.Diagnostics;
 
-cs
+
 //[module:CLSCompliant(true)]
 namespace DGVPrinterHelper //AllocationRequest
 {    
