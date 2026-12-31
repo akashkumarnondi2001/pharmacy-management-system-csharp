@@ -79,12 +79,6 @@ namespace PharmachyManagementSystem
 
 
 
-
-
-
-
-
-
            /* if(txtUsername.Text =="Shakil" && txtPassword.Text =="1234")
             {
                 Administrator am=new Administrator();
